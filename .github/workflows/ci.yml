@@ -18,10 +18,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Compile fetch_tenders.py
-        run: python -m py_compile fetch_tenders.py
+      - name: Compile scripts
+        run: python -m py_compile fetch_tenders.py update_index.py
       - name: Check CLI help
-        run: python fetch_tenders.py --help
+        run: |
+          python fetch_tenders.py --help
+          python update_index.py --help
       - name: Validate n8n workflow JSON
         run: |
           python - <<'PY'

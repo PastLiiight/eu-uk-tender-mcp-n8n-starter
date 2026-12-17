@@ -1,11 +1,13 @@
 # eu-uk-tender-starter
 
 [![CI](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/ci.yml)
+[![Daily Tender Snapshot](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/daily-snapshot.yml/badge.svg)](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/daily-snapshot.yml)
 
 Zero-dependency **EU TED API v3 Python** & **UK Find a Tender Service OCDS** starter CLI plus a ready-to-import **n8n procurement tender alert workflow** for B2B bid engineers, tender consultants, and public-sector sales teams.
 
 Query official European Union (`api.ted.europa.eu/v3/notices/search`) and United Kingdom (`find-tender.service.gov.uk/api/1.0/ocdsReleasePackages`) public procurement APIs directly with no API keys, no proxies, and no `pip` installs.
 
+- **Browse today's live 15-notice EU/UK tender brief:** [LIVE-TENDERS.md](./LIVE-TENDERS.md) *(auto-refreshed daily via GitHub Actions)*
 - **Run production-grade Actor on Apify Store:** [EU TED & UK Find a Tender Public Procurement Diff Monitor](https://apify.com/zhengheee/eu-uk-public-tender-diff)
 - **Need custom EU/UK tender & corrigenda briefings ($199/mo)?** [Request a private tender watchlist at pastlight.dev](https://pastlight.dev/)
 
