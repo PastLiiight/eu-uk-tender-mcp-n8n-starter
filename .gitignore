@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+TENDERS_BRIEF.md
+*.tmp

@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile fetch_tenders.py
+        run: python -m py_compile fetch_tenders.py
+      - name: Check CLI help
+        run: python fetch_tenders.py --help
+      - name: Validate n8n workflow JSON
+        run: |
+          python - <<'PY'
+          import json
+          with open("n8n-tender-alert.json", encoding="utf-8") as fh:
+              data = json.load(fh)
+          assert isinstance(data.get("nodes"), list) and len(data["nodes"]) >= 4
+          assert isinstance(data.get("connections"), dict)
+          PY
+      - name: Verify CLI argument validation
+        run: |
+          python - <<'PY'
+          import importlib
+          import subprocess
+          import sys
+
+          mod = importlib.import_module("fetch_tenders")
+          assert callable(getattr(mod, "main", None))
+          proc = subprocess.run([sys.executable, "fetch_tenders.py", "--help"], capture_output=True, text=True)
+          assert proc.returncode == 0
+          assert "--cpv" in proc.stdout and "--source" in proc.stdout
+          PY

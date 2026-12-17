@@ -1,0 +1,203 @@
+{
+  "name": "Past Light — EU TED & UK Find a Tender Daily Diff Alert",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 8,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "pl-tender-schedule",
+      "name": "Daily Tender Check",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zhengheee~eu-uk-public-tender-diff/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_API_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"jurisdictions\": [\"UK\", \"EU\"],\n  \"keywords\": \"\",\n  \"cpvPrefixes\": [],\n  \"onlyAmendments\": false,\n  \"updatedSinceDays\": 1,\n  \"maxItems\": 100\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "pl-tender-apify",
+      "name": "Run Apify EU & UK Tender Diff Monitor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "is-amendment-true",
+              "leftValue": "={{ $json.is_amendment }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            },
+            {
+              "id": "cpv-prefix-match",
+              "leftValue": "={{ Array.isArray($json.cpv_codes) && $json.cpv_codes.some((c) => String($env.TARGET_CPV_PREFIXES || '72,48').split(',').map((p) => p.trim()).filter(Boolean).some((p) => String(c).startsWith(p))) }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "or"
+        },
+        "options": {}
+      },
+      "id": "pl-tender-if",
+      "name": "Amendment or Target CPV?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        740,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const n = $json;\nconst tag = n.is_amendment ? '[AMENDMENT]' : '[TENDER]';\nconst cpvs = Array.isArray(n.cpv_codes) ? n.cpv_codes.join(', ') : '';\nconst val = n.estimated_value != null ? `${n.currency || ''} ${n.estimated_value}`.trim() : 'n/a';\nconst lines = [\n  `${tag} [${n.jurisdiction || 'PROC'}/${n.country_code || '--'}] ${n.title || n.notice_id}`,\n  `Notice ID: ${n.notice_id || ''}`,\n  `Buyer: ${n.buyer_name || 'n/a'}`,\n  `CPV: ${cpvs || 'n/a'}`,\n  `Est. Value: ${val}`,\n  `Deadline (UTC): ${n.submission_deadline_utc || 'n/a'}`,\n  `Published (UTC): ${n.published_at_utc || 'n/a'}`,\n  `SHA-256: ${n.snapshot_sha256 || ''}`,\n  `URL: ${n.source_url || ''}`\n];\nreturn {\n  json: {\n    notice_id: n.notice_id,\n    jurisdiction: n.jurisdiction,\n    country_code: n.country_code,\n    title: n.title,\n    buyer_name: n.buyer_name,\n    cpv_codes: n.cpv_codes || [],\n    estimated_value: n.estimated_value,\n    currency: n.currency,\n    published_at_utc: n.published_at_utc,\n    submission_deadline_utc: n.submission_deadline_utc,\n    is_amendment: Boolean(n.is_amendment),\n    snapshot_sha256: n.snapshot_sha256,\n    source_url: n.source_url,\n    alert_text: lines.join('\\n')\n  }\n};"
+      },
+      "id": "pl-tender-format",
+      "name": "Format Tender Alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        980,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ALERT_WEBHOOK_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $json.alert_text, notice_id: $json.notice_id, jurisdiction: $json.jurisdiction, country_code: $json.country_code, title: $json.title, buyer_name: $json.buyer_name, cpv_codes: $json.cpv_codes, estimated_value: $json.estimated_value, currency: $json.currency, published_at_utc: $json.published_at_utc, submission_deadline_utc: $json.submission_deadline_utc, is_amendment: $json.is_amendment, snapshot_sha256: $json.snapshot_sha256, source_url: $json.source_url }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "pl-tender-webhook",
+      "name": "Push Webhook Alert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1220,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Daily Tender Check": {
+      "main": [
+        [
+          {
+            "node": "Run Apify EU & UK Tender Diff Monitor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Apify EU & UK Tender Diff Monitor": {
+      "main": [
+        [
+          {
+            "node": "Amendment or Target CPV?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Amendment or Target CPV?": {
+      "main": [
+        [
+          {
+            "node": "Format Tender Alert",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Format Tender Alert": {
+      "main": [
+        [
+          {
+            "node": "Push Webhook Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
