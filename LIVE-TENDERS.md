@@ -2,8 +2,8 @@
 
 Auto-updated daily snapshot of the latest official European Union (**EU TED API v3**) and United Kingdom (**UK Find a Tender Service OCDS 1.0**) procurement notices and corrigenda.
 
-- **Featured Notices:** `15` (`EU TED`: `9`, `UK FTS`: `6`, `Amendments`: `3`)
-- **Latest Official Publication (UTC):** `2026-12-17T15:29:42Z`
+- **Featured Notices:** `15` (`EU TED`: `9`, `UK FTS`: `6`, `Amendments`: `5`)
+- **Latest Official Publication (UTC):** `2026-12-18T06:30:15Z`
 - **Hosted Apify Actor (Full CPV & Amendment Diff Monitor, Zero Proxy Cost):** [apify.com/zhengheee/eu-uk-public-tender-diff](https://apify.com/zhengheee/eu-uk-public-tender-diff)
 - **Private Custom Multi-Sector Tender Briefings ($199/mo):** [pastlight.dev](https://pastlight.dev/)
 
@@ -11,21 +11,21 @@ Auto-updated daily snapshot of the latest official European Union (**EU TED API 
 
 | Source | Type | Buyer | Title | CPV | Est. Value | Published (UTC) | SHA-256 | Notice |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `EU_TED/DE` | **AMENDMENT** | Fraunhofer-Gesellschaft zur Förderung der a… | Germany – Siteworks – Baustelleneinrichtung 70-00251-2260-302 - PR13288… | `45113000` | - | `2026-12-17T00:00:00Z` | `6e5128c736c0` | [875081-2026](https://ted.europa.eu/en/notice/-/detail/875081-2026) |
-| `EU_TED/RO` | **AMENDMENT** | UM 02032 CLUJ-NAPOCA | Romania – Central-heating equipment – Furnizare Vas de expansiune verti… | `39715210, 39137000` | RON 173,674 | `2026-12-17T00:00:00Z` | `0dc2d7dc6f25` | [874986-2026](https://ted.europa.eu/en/notice/-/detail/874986-2026) |
-| `EU_TED/DE` | **AMENDMENT** | Hamburger Energienetze GmbH | Germany – IT software package – SOC - Security Operations Center | `48517000, 48731000` | EUR 6,850,000 | `2026-12-17T00:00:00Z` | `7d4c785f6df7` | [874952-2026](https://ted.europa.eu/en/notice/-/detail/874952-2026) |
-| `EU_TED/SE` | NOTICE | Riksantikvarieämbetet | Sweden – Cleaning services – Lokalvård | `90910000, 90911300` | SEK 4,800,000 | `2026-12-17T00:00:00Z` | `9b23a8b072c2` | [875211-2026](https://ted.europa.eu/en/notice/-/detail/875211-2026) |
-| `UK_FTS/GB` | NOTICE | Portsmouth City Council | Lakeside North Harbour - Shuttle bus Service | `60112000, 60130000` | GBP 4,843,244 | `2026-12-17T15:29:42Z` | `eedb04da23f6` | [119905-2026](https://www.find-tender.service.gov.uk/Notice/119905-2026) |
-| `EU_TED/IE` | NOTICE | Maritime Area Regulatory Authority | Ireland – Business services: law, marketing, consulting, recruitment, p… | `79000000, 79211110` | EUR 2,033,000 | `2026-12-17T00:00:00Z` | `949c2f3b8253` | [875122-2026](https://ted.europa.eu/en/notice/-/detail/875122-2026) |
-| `UK_FTS/GB` | NOTICE | Northamptonshire Healthcare NHS Foundation… | Lead Neighbourhood Organisation - Obesity Pathway Innovation Programme… | `85100000` | GBP 750,000 | `2026-12-17T15:29:24Z` | `2666ee2cecc1` | [119904-2026](https://www.find-tender.service.gov.uk/Notice/119904-2026) |
-| `EU_TED/DE` | NOTICE | Stadt St. Georgen | Germany – Building installation work – Sanierung Robert-Gerwig-Schule,… | `45300000` | - | `2026-12-17T00:00:00Z` | `cfcac494f5e9` | [875113-2026](https://ted.europa.eu/en/notice/-/detail/875113-2026) |
-| `UK_FTS/GB` | NOTICE | NORTHAMPTONSHIRE HEALTHCARE NHS FOUNDATION… | Lead Neighbourhood Organisation - Obesity Pathway Innovation Programme… | `85100000` | GBP 450,000 | `2026-12-17T15:28:58Z` | `2a8a6cead73f` | [119903-2026](https://www.find-tender.service.gov.uk/Notice/119903-2026) |
-| `EU_TED/EE` | NOTICE | Tallinna Strateegiakeskus | Estonia – Software support services – Majandustarkvara SAP litsentside… | `72261000` | - | `2026-12-17T00:00:00Z` | `63a64112af02` | [875092-2026](https://ted.europa.eu/en/notice/-/detail/875092-2026) |
-| `UK_FTS/GB` | NOTICE | Central Bedfordshire Council | CBC-2114-Q-SM Public Health Funerals | `98371000` | GBP 59,000 | `2026-12-17T15:28:40Z` | `f13df2f7cc36` | [119902-2026](https://www.find-tender.service.gov.uk/Notice/119902-2026) |
-| `EU_TED/DE` | NOTICE | Landeshauptstadt Dresden, GB Wirtschaft, Di… | Germany – Tiling work – 37_STF-RZD: Stadtteilfeuerwehr Reitzendorf- Neu… | `45431000, 45431100` | EUR 148,470 | `2026-12-17T00:00:00Z` | `ee984932912f` | [875091-2026](https://ted.europa.eu/en/notice/-/detail/875091-2026) |
-| `UK_FTS/GB` | NOTICE | Aneurin Bevan University Bevan Health Board | CAS-One IR Cascination Equipment [Maintenance of] | `50000000` | GBP 239,088 | `2026-12-17T15:28:21Z` | `962d000ba92c` | [119901-2026](https://www.find-tender.service.gov.uk/Notice/119901-2026) |
-| `EU_TED/FR` | NOTICE | Communauté de communes de Lacq-Orthez | France – Survey services – MISSION DE SUIVI-ANIMATION D’UNE OPÉRATION P… | `79311000` | - | `2026-12-17T00:00:00Z` | `e7eaf4dfb861` | [875086-2026](https://ted.europa.eu/en/notice/-/detail/875086-2026) |
-| `UK_FTS/GB` | NOTICE | Pool Re Services Limited | PRE00406_Internal Audit Services | `79212200` | GBP 633,600 | `2026-12-17T15:28:20Z` | `edd10e534065` | [119900-2026](https://www.find-tender.service.gov.uk/Notice/119900-2026) |
+| `UK_FTS/CY` | **AMENDMENT** | Ministry of Defence | UK4 The provision of 2 Prime Mover and 2 Fuel Bowser trailers to the BD… | `34133110` | SGD 787,152 | `2026-12-18T06:30:15Z` | `6418477afa6d` | [120055-2026](https://www.find-tender.service.gov.uk/Notice/120055-2026) |
+| `EU_TED/RO` | **AMENDMENT** | Societatea Nationala de Transport Gaze Natu… | Romania – Guard services – Servicii de pază, monitorizare – intervenție… | `79713000, 79711000` | RON 4,916,135 | `2026-12-18T00:00:00Z` | `a4b6add616ce` | [880514-2026](https://ted.europa.eu/en/notice/-/detail/880514-2026) |
+| `EU_TED/SK` | **AMENDMENT** | Jadrová a vyraďovacia spoločnosť, a.s.; skr… | Slovakia – Systems support services – Podpora prostredia, užívateľov a… | `72253200` | EUR 3,488,899 | `2026-12-18T00:00:00Z` | `969e04c10d6b` | [880405-2026](https://ted.europa.eu/en/notice/-/detail/880405-2026) |
+| `EU_TED/FI` | **AMENDMENT** | Kaakkois-Suomen Tieto OY | Finland – Audio-visual equipment – AV-esitystekniikan laitteiden ja nii… | `32321200` | - | `2026-12-18T00:00:00Z` | `f9211fc468bd` | [880181-2026](https://ted.europa.eu/en/notice/-/detail/880181-2026) |
+| `EU_TED/RO` | **AMENDMENT** | MINISTERUL APARARII UNITATEA MILITARA 02033… | Romania – Paving and asphalting works – ACORD-CADRU LUCRĂRI REPARAȚII C… | `45233222, 45262310` | RON 1,673,496 | `2026-12-18T00:00:00Z` | `ef32ef80e507` | [880160-2026](https://ted.europa.eu/en/notice/-/detail/880160-2026) |
+| `EU_TED/DE` | NOTICE | Rhein-Hunsrück Entsorgung AöR | Germany – Transport equipment and auxiliary products to transportation… | `34000000, 34144500` | EUR 900,000 | `2026-12-18T00:00:00Z` | `ae09e77d4f90` | [880506-2026](https://ted.europa.eu/en/notice/-/detail/880506-2026) |
+| `UK_FTS/GB` | NOTICE | The Hillingdon Hospitals NHS Foundation Tru… | THH - Steam Hotwell Works MVH | `45351000` | GBP 179,467 | `2026-12-18T00:53:12Z` | `298fde2f98fd` | [120054-2026](https://www.find-tender.service.gov.uk/Notice/120054-2026) |
+| `EU_TED/DE` | NOTICE | Gemeinde Gallmersgarten | Germany – Telephone and data transmission services – EX-POST-BEKANNTMAC… | `64210000, 32571000` | EUR 1,227,360 | `2026-12-18T00:00:00Z` | `d16ba4672a32` | [880499-2026](https://ted.europa.eu/en/notice/-/detail/880499-2026) |
+| `UK_FTS/GB` | NOTICE | LIBERTY ACADEMY TRUST LTD. | Liberty Academy Trust Ltd - Provision of IT Support | `72000000` | GBP 218,147 | `2026-12-17T23:58:24Z` | `2be14fcd0f9a` | [120053-2026](https://www.find-tender.service.gov.uk/Notice/120053-2026) |
+| `EU_TED/IE` | NOTICE | Iarnród Eireann-Irish Rail | Ireland – Rolling stock – Iarnród Éireann Rolling Stock Requirements 20… | `34620000` | EUR 0 | `2026-12-18T00:00:00Z` | `802bf3684d73` | [880472-2026](https://ted.europa.eu/en/notice/-/detail/880472-2026) |
+| `UK_FTS/GB` | NOTICE | Foreign, Commonwealth and Development Office | ESFM: FM - Cleaning Services for the BE in Mexico City | `-` | - | `2026-12-17T21:48:22Z` | `ff01c189e431` | [120051-2026](https://www.find-tender.service.gov.uk/Notice/120051-2026) |
+| `EU_TED/DE` | NOTICE | Landesamt für Straßenbau und Verkehr, Zentr… | Germany – Installation of road signs – Lieferung und Montage von Wegwei… | `45233290` | - | `2026-12-18T00:00:00Z` | `9a95b83f9d39` | [880468-2026](https://ted.europa.eu/en/notice/-/detail/880468-2026) |
+| `UK_FTS/GB` | NOTICE | Isle of Wight Council | Waste Management Services Contract | `90510000, 90523000` | GBP 50,000,000 | `2026-12-17T19:57:57Z` | `b4c2eea0f948` | [120050-2026](https://www.find-tender.service.gov.uk/Notice/Attachment/A-27901) |
+| `EU_TED/ES` | NOTICE | Empresa Municipal de la Vivienda y Suelo de… | Spain – Repair and maintenance services of building installations – Man… | `50700000, 50330000` | EUR 16,150,000 | `2026-12-18T00:00:00Z` | `00eb1114e56f` | [880461-2026](https://ted.europa.eu/en/notice/-/detail/880461-2026) |
+| `UK_FTS/GB` | NOTICE | Gedling Borough Council | The provision of an Interim Principal Accountant | `79000000` | GBP 141,048 | `2026-12-17T19:49:24Z` | `7dbbdcb6cd14` | [120049-2026](https://www.find-tender.service.gov.uk/Notice/120049-2026) |
 
 ---
 
