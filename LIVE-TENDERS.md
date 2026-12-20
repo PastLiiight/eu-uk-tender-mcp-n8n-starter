@@ -3,7 +3,7 @@
 Auto-updated daily snapshot of the latest official European Union (**EU TED API v3**) and United Kingdom (**UK Find a Tender Service OCDS 1.0**) procurement notices and corrigenda.
 
 - **Featured Notices:** `15` (`EU TED`: `5`, `UK FTS`: `10`, `Amendments`: `5`)
-- **Latest Official Publication (UTC):** `2026-12-18T23:42:07Z`
+- **Latest Official Publication (UTC):** `2026-12-19T18:47:55Z`
 - **Hosted Apify Actor (Full CPV & Amendment Diff Monitor, Zero Proxy Cost):** [apify.com/zhengheee/eu-uk-public-tender-diff](https://apify.com/zhengheee/eu-uk-public-tender-diff)
 - **Private Custom Multi-Sector Tender Briefings ($199/mo):** [pastlight.dev](https://pastlight.dev/)
 
@@ -11,21 +11,21 @@ Auto-updated daily snapshot of the latest official European Union (**EU TED API 
 
 | Source | Type | Buyer | Title | CPV | Est. Value | Published (UTC) | SHA-256 | Notice |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `UK_FTS/GB` | **AMENDMENT** | Ministry of Defence | Remote Weapon Station - RFP for Technology Demonstration | `73430000, 73410000` | GBP 195,000 | `2026-12-19T09:15:15Z` | `7ffc7baabb99` | [120637-2026](https://www.find-tender.service.gov.uk/Notice/Attachment/A-28021) |
 | `UK_FTS/GB` | **AMENDMENT** | Crown Commercial Service | Space Technology Solutions | `-` | - | `2026-12-18T23:36:35Z` | `acc54bfda4b7` | [120635-2026](https://www.find-tender.service.gov.uk/Notice/120635-2026) |
 | `UK_FTS/GB` | **AMENDMENT** | Crown Commercial Service | Space Technology Solutions | `-` | - | `2026-12-18T23:34:59Z` | `3a61cbb88dc3` | [120634-2026](https://www.find-tender.service.gov.uk/Notice/120634-2026) |
 | `UK_FTS/GB` | **AMENDMENT** | Crown Commercial Service | Space Technology Solutions | `-` | - | `2026-12-18T23:33:24Z` | `d77bb28f4235` | [120633-2026](https://www.find-tender.service.gov.uk/Notice/120633-2026) |
 | `UK_FTS/GB` | **AMENDMENT** | Crown Commercial Service | Space Technology Solutions | `-` | - | `2026-12-18T23:31:17Z` | `760df4495523` | [120632-2026](https://www.find-tender.service.gov.uk/Notice/120632-2026) |
-| `UK_FTS/GB` | **AMENDMENT** | Shaftesbury Town Council | Concession - Cafe facilities at Mampitts Hub, Shaftesbury | `55511000, 55512000` | GBP 80,000 | `2026-12-18T18:32:08Z` | `eedc947d7024` | [120623-2026](https://www.find-tender.service.gov.uk/Notice/Attachment/A-25396) |
-| `EU_TED/FR` | NOTICE | MAIRIE DE TAIN L'HERMITAGE | France – Insurance services – Passation de marchés d'assurances pour le… | `66510000, 66515000` | EUR 192,453 | `2026-12-18T00:00:00Z` | `ebee6755b501` | [882664-2026](https://ted.europa.eu/en/notice/-/detail/882664-2026) |
-| `UK_FTS/GB` | NOTICE | London Borough of Croydon | Best Start In Life Family Hubs Services | `85000000` | GBP 55,243 | `2026-12-18T23:42:07Z` | `3c7a1a530c87` | [120636-2026](https://www.find-tender.service.gov.uk/Notice/120636-2026) |
-| `EU_TED/FR` | NOTICE | Commune d'Évry-Courcouronnes | France – Litter collection services – Nettoiement des Espaces Publics d… | `90511300, 90511100` | - | `2026-12-18T00:00:00Z` | `24df537d03b1` | [882557-2026](https://ted.europa.eu/en/notice/-/detail/882557-2026) |
-| `UK_FTS/GB` | NOTICE | Central Bedfordshire Council | CBC-2189-T-MD Training Framework | `80000000, 80500000` | GBP 1,500,000 | `2026-12-18T22:32:58Z` | `ce3be663ed11` | [120631-2026](https://www.find-tender.service.gov.uk/Notice/120631-2026) |
-| `EU_TED/LV` | NOTICE | Valsts akciju sabiedrība "STARPTAUTISKĀ LID… | Latvia – Furniture (incl. office furniture), furnishings, domestic appl… | `39000000` | EUR 8,888 | `2026-12-18T00:00:00Z` | `cf270433ae05` | [882551-2026](https://ted.europa.eu/en/notice/-/detail/882551-2026) |
-| `UK_FTS/GB` | NOTICE | Department for Work & Pensions | Skills Celebrations Sponsorship Services | `79952000` | GBP 319,500 | `2026-12-18T22:32:49Z` | `73769a9e4fd1` | [120630-2026](https://www.find-tender.service.gov.uk/Notice/120630-2026) |
-| `EU_TED/RO` | NOTICE | MUNICIPIUL RAMNICU VALCEA | Romania – Landscaping work for parks – Executie lucrari in cadrul proie… | `45112711, 45111291` | RON 23,495,981 | `2026-12-18T00:00:00Z` | `1920c7586a71` | [882548-2026](https://ted.europa.eu/en/notice/-/detail/882548-2026) |
-| `UK_FTS/GB` | NOTICE | London Borough of Barking and Dagenham | Integrated Procurement, Tendering and Contract Management Platform | `48490000, 72212490` | GBP 348,770 | `2026-12-18T21:21:41Z` | `5a3707945c3d` | [120629-2026](https://www.find-tender.service.gov.uk/Notice/120629-2026) |
-| `EU_TED/CZ` | NOTICE | SPRÁVA INFORMAČNÍCH TECHNOLOGIÍ MĚSTA PLZNĚ… | Czechia – Miscellaneous software package and computer systems – Dodávka… | `48900000` | EUR 9,748,597 | `2026-12-18T00:00:00Z` | `9d4cd866088d` | [882541-2026](https://ted.europa.eu/en/notice/-/detail/882541-2026) |
-| `UK_FTS/GB` | NOTICE | Places for London Limited | Places_00071 – Places for London Facilities Management | `90900000, 44521110` | GBP 16,323,770 | `2026-12-18T20:18:24Z` | `e9b3274a1ef7` | [120628-2026](https://www.find-tender.service.gov.uk/Notice/120628-2026) |
+| `EU_TED/PL` | NOTICE | OKRĘGOWY INSPEKTORAT SŁUŻBY WIĘZIENNEJ W WA… | Poland – Education and training services – OI.FERS.2230.3.2026. Świadcz… | `80000000, 80570000` | - | `2026-12-18T00:00:00Z` | `0ba485498800` | [884661-2026](https://ted.europa.eu/en/notice/-/detail/884661-2026) |
+| `UK_FTS/GB` | NOTICE | London Borough of Southwark | Shared Lives (Learning Disabilities) | `85000000, 98000000` | GBP 250,000 | `2026-12-19T18:47:55Z` | `01574dc60563` | [120642-2026](https://www.find-tender.service.gov.uk/Notice/120642-2026) |
+| `EU_TED/DE` | NOTICE | Otto-von-Guericke-Universität Magdeburg, Ab… | Germany – Mainframe computer – Beschaffung eines GPU-basierten Hochleis… | `30211000, 48822000` | EUR 847,100 | `2026-12-18T00:00:00Z` | `d3bab4f6db2b` | [883500-2026](https://ted.europa.eu/en/notice/-/detail/883500-2026) |
+| `UK_FTS/GB` | NOTICE | North Tyneside Borough Council | Household Energy Payment Delivery | `66120000, 72300000` | GBP 37,156 | `2026-12-19T14:55:16Z` | `293f20b0086f` | [120641-2026](https://www.find-tender.service.gov.uk/Notice/120641-2026) |
+| `EU_TED/ES` | NOTICE | Servicio de Salud de las Illes Balears | Spain – Medicinal products for the blood, blood-forming organs and the… | `33620000` | EUR 473,605 | `2026-12-18T00:00:00Z` | `c3f3bc86b097` | [883413-2026](https://ted.europa.eu/en/notice/-/detail/883413-2026) |
+| `UK_FTS/GB` | NOTICE | Rainey Endowed School | Catering Tender Rainey Endowed School | `55520000` | GBP 1,750,000 | `2026-12-19T13:09:24Z` | `d3ffc612a79a` | [120640-2026](https://www.find-tender.service.gov.uk/Notice/Attachment/A-28024) |
+| `EU_TED/LV` | NOTICE | Valsts aizsardzības loģistikas un iepirkumu… | Latvia – Parts of firearms and ammunition – Trijkāja balsta komplektu p… | `35340000, 38650000` | EUR 832 | `2026-12-18T00:00:00Z` | `5ee3ada2e0d2` | [883350-2026](https://ted.europa.eu/en/notice/-/detail/883350-2026) |
+| `UK_FTS/GB` | NOTICE | North Tyneside Borough Council | Digitisation and Integration of Historic Traffic Regulation Orders into… | `35126000, 72311100` | GBP 54,500 | `2026-12-19T13:03:31Z` | `4e38f6ec247e` | [120639-2026](https://www.find-tender.service.gov.uk/Notice/120639-2026) |
+| `EU_TED/DK` | NOTICE | Danish Ministry of Defence Acquisition and… | Denmark – Security, fire-fighting, police and defence equipment – Reque… | `35000000, 35613000` | - | `2026-12-18T00:00:00Z` | `96c99d31f1fd` | [883046-2026](https://ted.europa.eu/en/notice/-/detail/883046-2026) |
+| `UK_FTS/GB` | NOTICE | TRANSPORT UK EAST MIDLANDS LIMITED | Wheel Lathe Servicing and Maintenance Contract Extension 2027 | `50530000` | EUR 30,150 | `2026-12-19T11:05:18Z` | `131d267da7d7` | [120638-2026](https://www.find-tender.service.gov.uk/Notice/120638-2026) |
 
 ---
 
